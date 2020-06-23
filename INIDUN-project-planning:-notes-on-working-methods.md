@@ -1,3 +1,15 @@
+NEXT MEETING: 30 June, 13:00
+
+**MEETING AGENDA (30 June)**
+
+* Set coming meetings: B has to change Sept 8. 
+* Website status?
+* Next steps on Legal documents
+* Next steps on Proceedings; _Courier_
+* Status of UNESCO agreement
+
+...
+
 Here is the agenda for the meeting we held on May 6, 2020. It includes some notes Ben took then. All "to do"s have been incorporated into GitHub projects as issues.
  
 **MEETING AGENDA (6 May 2020)**
