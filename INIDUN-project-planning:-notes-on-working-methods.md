@@ -5,6 +5,9 @@ NEXT MEETING: 30 June, 13:00
 * Set coming meetings: B has to change Sept 8. 
 * Website status?
 * Next steps on Legal documents
+  * Where to post on-going notes and/or writing on this? In Github? Google drive?
+  * Discuss Fredrik's suggestions (email 29/6)
+  * Define text curating wish-list 
 * Next steps on Proceedings; _Courier_
 * Status of UNESCO agreement
 
