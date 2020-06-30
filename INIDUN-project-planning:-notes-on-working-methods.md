@@ -1,4 +1,13 @@
-NEXT MEETING: 30 June, 13:00
+### NEXT MEETING: 1 September, 13:00
+
+**MEETING NOTES (30 June)**
+
+* Next meeting is moved to 1 Sept, kl 13, via zoom. Aim to hold October meeting (Tuesday, 6 Oct) in Umeå.
+* Approved Kajsa's excellent website design; Andreas will try to implement. Discussed how B can do updates through VSC.
+* Re: text analysis of the UNESCO standard-setting instruments (SSIs), we agreed that a hypothesis-testing route was the best way to go (but not excluding that we will run some tests of the kind Fredrik suggested, inspired by Moretti and Pestre, "Bankspeak".
+* Next step on that: identify our (historical) hypotheses, framed ideally against some statements by other scholars. On that basis, identify several text-analytical methods we want to use to test these. Prepare a list of these methods (with reference to tools created for earlier projects) to present to Roger and Andreas by end of August 2020.
+* Writing and notes on this topic (with the goal of writing an article on the SSIs during fall 2020), will be posted in the newly created GitHub document: inidun/Project-PM-minutes-and-notes/blob/master/UNESCO SSI paper notes.md
+* In the meantime, work will proceed on gathering and curating texts for corpora A (Proceedings) and C (Courier). Ben will ask Unesco contact about how Courier files are tagged, etc.
 
 **MEETING AGENDA (30 June)**
 
